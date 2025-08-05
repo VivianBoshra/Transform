@@ -1,0 +1,47 @@
+
+.parent
+{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 
+    500px;
+}
+.parent div {
+
+    border-radius: 100px;
+    background-image: url(transform.jpg);
+    background-size: cover;
+    
+    background-position: center center;
+    transition: transform 0.5s ease-in 0s;
+
+    opacity: 0.3;
+    width: 150px;
+    height: 150px;
+    
+    
+
+}
+
+
+
+.child1:hover {
+transform: scale(1.5)  rotate(50deg);
+   opacity: 1;
+
+} 
+.child2:hover {
+transform: scale(1.5)   translateX(-50px);
+   opacity: 1;
+
+} 
+.child3:hover {
+transform:  scale(1.5) translateX(50px)   ;
+   opacity: 1;
+} 
+.child4:hover {
+transform: scale(1.5)  rotate(-50deg);
+   opacity: 1;
+
+} 
